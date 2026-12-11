@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "axios": "^0.19.0",
-    "nodemon": "^1.19.1",
+    "nodemon": "^3.1.14",
     "read-excel-file": "^4.0.2"
   }
 }
